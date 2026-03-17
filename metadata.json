@@ -1,0 +1,7 @@
+{
+  "name": "血检智析 (HemaInsight): 血液分析助手",
+  "description": "智能医学实验室助手，可通过图像分析血常规（CBC）结果，识别关键异常并提供临床参考。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
